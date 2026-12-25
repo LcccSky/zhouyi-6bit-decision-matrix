@@ -1,0 +1,33 @@
+{
+  "title": "Zhouyi 6-Bit Decision Matrix & Astronomical True Solar Time Najia Specification (SPEC-v2.5.0)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "HexSage Classical Systems Research"
+    }
+  ],
+  "description": "Zero-dependency reference implementation and 8 cross-timezone diagnostic vectors for classical I Ching (Zhouyi) 3-coin (2:6:6:2) vs 50-stalk yarrow (1:5:7:3) line generation, Jing Fang Six-Line (Liu Yao) 8-Palace 3-bit XOR Najia, and Spencer (1971) Equation of Time True Solar calibration. Live reference compiler: https://hexsage.ai/methodology and https://hexsage.ai/six-lines-najia.",
+  "keywords": [
+    "I Ching",
+    "Zhouyi",
+    "Liu Yao",
+    "Jing Fang Najia",
+    "True Solar Time",
+    "Equation of Time",
+    "Boolean hypercube",
+    "Combinatorics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://hexsage.ai/methodology",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://hexsage.ai/six-lines-najia",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}

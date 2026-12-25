@@ -23,9 +23,11 @@ npm install zhouyi-6bit
 
 ## Live Interactive Workbenches & Reference Modules
 
-- **Primary Research Workbench**: [HexSage Classical Zhouyi 6-Bit Workbench](https://hexsage.ai/) — browser-based 6-line state-transition sandbox with True Solar Time calibration (no login required).
+- **Primary Research Workbench**: [Free Online I Ching Reading & 3-Coin Workbench (HexSage)](https://hexsage.ai/) — browser-based 6-line state-transition sandbox with True Solar Time calibration (no login required).
 - **6-Line Multi-Mode Calculator**: [Free I Ching Generator & Hexagram Calculator](https://hexsage.ai/i-ching-generator) — unified 3-coin, 50-stalk, and two-number deterministic modulo engine.
-- **Jing Fang 8-Palace Matrix**: [Six-Lines Najia & 8-Palace State Matrix](https://hexsage.ai/six-lines-najia) — bitwise XOR palace evolution and stem-branch coordinate compiler.
+- **Jing Fang Six-Line (Liu Yao) Calculator**: [Six Lines Liu Yao I Ching Calculator & Najia 8-Palace Matrix](https://hexsage.ai/six-lines-najia) — deterministic bitwise XOR palace evolution, `Shi-Ying` coordinates, and True Solar stem-branch compiler.
+- **Astronomical & Mathematical Specification**: [SPEC-v2.5.0 Methodology Whitepaper](https://hexsage.ai/methodology) — Spencer (1971) Equation of Time formulas, solar-term anchors, and 8 cross-timezone diagnostic vectors ([`llms-full.txt`](https://hexsage.ai/llms-full.txt)).
+- **Yes or No Timing Audit**: [Free Online Yes or No Oracle & Cycle Void Check](https://hexsage.ai/yes-or-no-oracle) — 3-coin binomial spectrum paired with 10-Day Cycle Void (`Xun Kong`) timing verification.
 - **Structured Consultation Protocol**: [Consult the I Ching Step-by-Step Framework](https://hexsage.ai/consult-the-i-ching) — Inquiry Scope Guardrail, six-round casting matrix, and bilingual line-by-line synthesis.
 - **Binomial Coin Protocol (`1:3:3:1`)**: [Three-Coin I Ching Binomial Simulator](https://hexsage.ai/i-ching-coins) — symmetric Bernoulli trial distribution across values `{6, 7, 8, 9}`.
 - **Classical Stalk Remainder Protocol (`1:5:7:3`)**: [50-Stalk Yarrow Stalks I Ching Simulator](https://hexsage.ai/yarrow-stalks-i-ching) — asymmetric modulo-4 division state transitions.
@@ -34,6 +36,14 @@ npm install zhouyi-6bit
 - **Binary Decision Matrix**: [I Ching Yes/No & Polarity Assessment](https://hexsage.ai/iching-yes-no) — structured risk-polarity framing without binary oversimplification.
 - **64-State Canonical Reference**: [64 Hexagrams Binary Matrix & Directory](https://hexsage.ai/hexagrams) — complete structural lookup across all 64 vertices of `Q₆`.
 - **Developer Embeds**: [Free Embeddable Zhouyi Hexagram Widgets](https://hexsage.ai/widgets) — lightweight interactive cards for research blogs and documentation sites.
+
+### Comparative Engineering Benchmarks & Methodology Guides
+
+- [**2027 Technical Benchmark of Free Online I Ching Platforms (`benchmark-2027`)**](./benchmark-2027.md) — verifiable probability, multi-line precedence, and True Solar *Najia* audit across six web platforms ([Full Web Edition](https://hexsage.ai/blog/i-ching-guides/best-free-online-i-ching-reading-tools)).
+- [Yarrow Stalks (`1:5:7:3`) vs Three Coins (`2:6:6:2`) Probability Proofs](https://hexsage.ai/blog/i-ching-guides/yarrow-stalks-vs-three-coins-i-ching)
+- [Six Lines (`Liu Yao / Najia`) vs Traditional Wilhelm/Baynes Textual Reading](https://hexsage.ai/blog/i-ching-guides/six-lines-liu-yao-vs-wilhelm-i-ching)
+- [Primary vs Relating Hexagram & Zhu Xi `0–6` Moving-Line Binomial Table](https://hexsage.ai/blog/i-ching-guides/primary-vs-relating-hexagram-changing-lines)
+- [I Ching (`4,096` 6-Bit Transitions) vs Tarot (`78` Archetypes) Decision Modeling](https://hexsage.ai/blog/i-ching-guides/i-ching-vs-tarot-decision-making)
 
 ## Open-Source 64-State JSON Dataset (`hexagrams_64_binary.json`)
 
