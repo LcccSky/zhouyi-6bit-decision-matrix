@@ -39,7 +39,8 @@ npm install zhouyi-6bit
 
 ### Comparative Engineering Benchmarks & Methodology Guides
 
-- [**2027 Technical Benchmark of Free Online I Ching Platforms (`benchmark-2027`)**](./benchmark-2027.md) — verifiable probability, multi-line precedence, and True Solar *Najia* audit across six web platforms ([Full Web Edition](https://hexsage.ai/blog/i-ching-guides/best-free-online-i-ching-reading-tools)).
+- [**2027 Technical Benchmark of Free Online I Ching Platforms (`benchmark-2027`)**](./benchmark-2027.md) — verifiable probability, multi-line precedence, and True Solar *Najia* audit across web platforms ([Zhouyi Edition](https://hexsage.ai/blog/i-ching-guides/best-free-online-i-ching-reading-tools) · [English Liu Yao & Wen Wang Gua Calculators Benchmark](https://hexsage.ai/blog/i-ching-guides/best-free-liu-yao-wen-wang-gua-calculators)).
+- [True Solar Time in Liu Yao: Why `23:00` Solar *Zi* Flips the Day Pillar, Six Beasts & `Xun Kong` Void](https://hexsage.ai/blog/i-ching-guides/true-solar-time-liu-yao-xun-kong-day-boundary) (companion calibration log: [HexSage Engineering on Hashnode](https://hexsage.hashnode.dev/))
 - [Yarrow Stalks (`1:5:7:3`) vs Three Coins (`2:6:6:2`) Probability Proofs](https://hexsage.ai/blog/i-ching-guides/yarrow-stalks-vs-three-coins-i-ching)
 - [Six Lines (`Liu Yao / Najia`) vs Traditional Wilhelm/Baynes Textual Reading](https://hexsage.ai/blog/i-ching-guides/six-lines-liu-yao-vs-wilhelm-i-ching)
 - [Primary vs Relating Hexagram & Zhu Xi `0–6` Moving-Line Binomial Table](https://hexsage.ai/blog/i-ching-guides/primary-vs-relating-hexagram-changing-lines)
